@@ -1,0 +1,69 @@
+{
+  "project_info": {
+    "project_number": "527271350612",
+    "firebase_url": "https://monitoring-bandul-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "monitoring-bandul",
+    "storage_bucket": "monitoring-bandul.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:527271350612:android:ca111420a6afc8a38fb8c1",
+        "android_client_info": {
+          "package_name": "com.example.aplikasi_bandul"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "527271350612-q0krj6r5heelonvfjim3trc9pku23ogr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxf-GZa_oxZdLUuLPMyIn_S0kK-u43L8c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "527271350612-q0krj6r5heelonvfjim3trc9pku23ogr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:527271350612:android:8b33e6f7a3817ee48fb8c1",
+        "android_client_info": {
+          "package_name": "com.example.praktikumfisikasmk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "527271350612-q0krj6r5heelonvfjim3trc9pku23ogr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxf-GZa_oxZdLUuLPMyIn_S0kK-u43L8c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "527271350612-q0krj6r5heelonvfjim3trc9pku23ogr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
